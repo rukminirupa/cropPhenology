@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Crop Phenology Classification Project
 
 ## Overview
@@ -115,3 +116,6 @@ This will:
 - All visualizations include colored backgrounds representing phenology stages
 - Progress is automatically saved during satellite extraction (every 10 plots)
 
+=======
+# cropPhenology
+>>>>>>> 4d10b9cce7f591cdab864b89574191d89b4aabf2
